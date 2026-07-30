@@ -16,16 +16,12 @@ This project implements a simple HTTP/1.1 web server written in pure **C** for *
 
 ## 📁 Project Structure
 
-```text
-.
-├── main.c        # Program entry point and lifecycle control
-├── server.c      # Socket initialization, event loop, and thread management
-├── request.c     # HTTP request string parsing and struct population
-├── response.c    # HTTP response formatting and socket writing
-├── Makefile      # Build automation script
-└── README.md     # Project documentation
+-  `main.c`:  Program entry point and lifecycle control
+- `server.c` : Socket initialization, event loop, and thread management
+-  `request.c` : HTTP request string parsing and struct population
+- `response.c` : HTTP response formatting and socket writing
+- `Makefile` : Build automation script
 
-```
 ---
 ## 🛠️ Prerequisites
 
