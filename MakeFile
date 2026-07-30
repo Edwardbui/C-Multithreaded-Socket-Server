@@ -1,0 +1,5 @@
+all:
+	gcc main.c server.c request.c response.c -o server -lpthread
+
+clean:
+	rm -f server
